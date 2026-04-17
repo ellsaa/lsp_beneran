@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1776390074,
+        "nama": "Web School",
+        "foto": "https://cdn.pixabay.com/photo/2015/09/23/08/17/school-953123_1280.jpg",
+        "kategori": "Web",
+        "deskripsi": "mengerjakan web sekolah"
+    },
+    {
+        "id": 1776390206,
+        "nama": "Smart Home",
+        "foto": "https://cdn.pixabay.com/photo/2020/03/05/17/36/smart-home-4905021_1280.jpg",
+        "kategori": "IoT",
+        "deskripsi": "pengerjaan iot"
+    },
+    {
+        "id": 1776391333,
+        "nama": "Camera",
+        "foto": "https://cdn.pixabay.com/photo/2019/02/12/12/56/camera-3992128_1280.jpg",
+        "kategori": "Mobile",
+        "deskripsi": "memotret menggunakan camera digital"
+    },
+    {
+        "id": 1776393800,
+        "nama": "Shoping List",
+        "foto": "https://cdn.pixabay.com/photo/2015/07/25/11/49/hand-859514_1280.jpg",
+        "kategori": "Mobile",
+        "deskripsi": "menulis tugas yang diberikan oleh guru"
+    }
+]
